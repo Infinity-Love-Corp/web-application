@@ -1,0 +1,24 @@
+{
+  "en": {
+    "translation": {
+      "common": {
+        "welcome": "Welcome",
+        "get_started": "Get Started",
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "success": "Success"
+      }
+    }
+  },
+  "uk": {
+    "translation": {
+      "common": {
+        "welcome": "Ласкаво просимо",
+        "get_started": "Почати",
+        "loading": "Завантаження...",
+        "error": "Виникла помилка",
+        "success": "Успіх"
+      }
+    }
+  }
+}
